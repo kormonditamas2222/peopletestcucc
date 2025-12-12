@@ -1,0 +1,20 @@
+﻿<Window x:Class="PeopleProject.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PeopleProject"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="tbox_be" HorizontalAlignment="Left" Margin="238,127,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Button x:Name="btn_be" Content="Beküldés" HorizontalAlignment="Left" Margin="265,161,0,0" VerticalAlignment="Top" Click="btn_be_Click"/>
+        <Label Content="Életkor:" HorizontalAlignment="Left" Margin="184,123,0,0" VerticalAlignment="Top"/>
+        <Label Content="Minimum életkor:" HorizontalAlignment="Left" Margin="124,234,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbox_min" HorizontalAlignment="Left" Margin="232,238,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Label Content="Maximum életkor:" HorizontalAlignment="Left" Margin="122,265,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbox_max" HorizontalAlignment="Left" Margin="232,269,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <Button x:Name="btn_atlag" Content="Átlagszámítás" HorizontalAlignment="Left" Margin="253,303,0,0" VerticalAlignment="Top" Click="btn_atlag_Click"/>
+        <ListBox x:Name="lb_eletkorok" Width="200" Height="300" Margin="470,67,130,67"/>
+    </Grid>
+</Window>
